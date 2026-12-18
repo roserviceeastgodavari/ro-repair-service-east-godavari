@@ -2,7 +2,7 @@
 
 **Miniatur Dokar, Miniatur Andong, dan Miniatur Becak: Panduan Mengamankan Koleksi dari Guncangan, Hewan Peliharaan, dan Kecelakaan Rumah Tangga**
 
-Kebanyakan kerusakan pada benda kecil terjadi bukan karena usia, melainkan karena kecelakaan sepele: lengan baju yang menyenggol, kucing yang melompat ke rak, atau getaran dari lantai yang bergoyang. Miniatur dokar, miniatur andong, dan miniatur becak berbahan perak memiliki bagian ramping yang mudah bengkok, sehingga perlindungan di tempat pajangnya sama pentingnya dengan kualitas pembuatannya. Tulisan ini membahas cara memetakan risiko di rumah, memasang pengaman sederhana, dan menyiapkan rencana bila terjadi hal yang tidak diinginkan.
+Kebanyakan kerusakan pada benda kecil terjadi bukan karena usia, melainkan karena kecelakaan sepele: lengan baju yang menyenggol, kucing yang melompat ke rak, atau getaran dari lantai yang bergoyang. Miniatur dokar, miniatur andong, dan miniatur becak berbahan perak memiliki bagian ramping yang mudah bengkok. Harga miniatur becak perak mencerminkan jam kerja pengrajin dan ketelitian detailnya, sehingga perlindungan di tempat pajang sama pentingnya dengan kualitas pembuatannya. Tulisan ini membahas cara memetakan risiko di rumah, memasang pengaman sederhana, dan menyiapkan rencana bila terjadi hal yang tidak diinginkan.
  
 ## Mengapa Keamanan di Rumah Layak Dipikirkan sejak Awal
  
@@ -37,8 +37,8 @@ Perlindungan yang baik tidak harus mahal. Beberapa bahan yang tersedia luas suda
 ### Gel atau Lilin Perekat Khusus Pajangan
  
 Banyak kolektor memakai lilin atau gel perekat berbahan lunak yang dirancang untuk menahan benda kecil di permukaan tanpa merusaknya. Sebutir kecil di bawah roda atau alas cukup menahan benda dari geseran ringan. Gunakan dalam jumlah sedikit, dan bersihkan sisa perekat sebelum memindahkan benda agar tidak menempel pada logam.
- 
-Pada benda bersambungan halus seperti [miniatur becak](https://seanluke.dongkrakbisnis.com/produk/967250/becak-miniatur-perak-souvenir-khas-kotagede-yogyakarta/), tempatkan perekat pada alas atau dudukan, bukan pada bagian ramping seperti kap atau rangka. Cabut dengan gerakan memutar pelan, jangan ditarik lurus ke atas.
+
+Bagi Anda yang sudah mengeluarkan [harga miniatur becak](https://seanluke.dongkrakbisnis.com/produk/967250/becak-miniatur-perak-souvenir-khas-kotagede-yogyakarta/) perak dengan sambungan halus, perlindungan semacam ini terbilang murah. Tempatkan perekat pada alas atau dudukan, bukan pada bagian ramping seperti kap atau rangka. Cabut dengan gerakan memutar pelan, jangan ditarik lurus ke atas.
  
 ### Alas Antiselip dan Pembatas Rak
  
